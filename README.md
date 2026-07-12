@@ -64,10 +64,16 @@ Example:
 
 ## Architecture
 
-The project is built with React, Vite, React Three Fiber, Drei, GSAP, and Zustand. The 3D digital twin is generated from JSON data stored in `src/data/asset.json`, where each component contains its ID, name, type, status, temperature, health, battery value, position, scale, and color.
-The main app layout is handled in src/App.jsx. The 3D scene is created in `src/components/Scene.jsx`, which manages lighting, camera controls, environment, grid floor, and smooth camera focus behavior. The EV bike model and its product structure are built in `src/components/DigitalTwin.jsx`, while each interactive component is rendered through `src/components/TwinPart.jsx`.
-Application state is managed with Zustand in `src/store/useTwinStore.js`. This store controls selected components, telemetry updates, component visibility, dashboard values, event logs, theme mode, inspection mode, exploded view, and camera reset actions.
-Live telemetry is simulated in `src/hooks/useLiveTelemetry.js`, which updates component health, temperature, battery, and status every 2.5 seconds. The dashboard UI is split into separate components for KPIs, selected component details, visibility controls, and event logs.
+- Framework: The project is built with React, Vite, React Three Fiber, Drei, GSAP, and Zustand.
+- Data source: The 3D digital twin is generated from JSON data stored in `src/data/asset.json`.
+- Component data: Each JSON component contains its ID, name, type, status, temperature, health, battery value, position, scale, and color.
+- Main layout: `src/App.jsx` handles the main application layout, 3D canvas, dashboard rail, and global controls.
+- 3D scene: `src/components/Scene.jsx` manages lighting, camera controls, environment, grid floor, and smooth camera focus behavior.
+- Product model: `src/components/DigitalTwin.jsx` builds the EV bike model and product structure.
+- Interactive parts: `src/components/TwinPart.jsx` renders each clickable component with status colors, selected highlight, offline dimming, and telemetry indicators.
+- State management: `src/store/useTwinStore.js` manages selected components, telemetry updates, component visibility, dashboard values, event logs, theme mode, inspection mode, exploded view, and camera reset actions.
+- Live telemetry: `src/hooks/useLiveTelemetry.js` simulates updates for component health, temperature, battery, and status every 2.5 seconds.
+- Dashboard UI: The dashboard is split into components for KPIs, selected component details, visibility controls, and event logs.
 
 ## Performance Notes
 
