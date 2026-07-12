@@ -64,17 +64,10 @@ Example:
 
 ## Architecture
 
-- `src/App.jsx`: Main layout, viewer canvas, dashboard rail, and global controls.
-- `src/data/asset.json`: Digital twin asset and component data.
-- `src/store/useTwinStore.js`: Zustand store for selection, visibility, theme, exploded view, inspection mode, telemetry, and event log.
-- `src/hooks/useLiveTelemetry.js`: Mock live update interval.
-- `src/components/Scene.jsx`: Lights, environment, camera controls, camera focus, and scene base.
-- `src/components/DigitalTwin.jsx`: Builds the EV bike and JSON-driven parts.
-- `src/components/TwinPart.jsx`: Interactive part rendering, status color, selected glow, offline dimming, and blinking critical indicator.
-- `src/components/LiveDashboard.jsx`: KPI panel.
-- `src/components/SidePanel.jsx`: Selected component detail panel.
-- `src/components/VisibilityPanel.jsx`: Component visibility toggles.
-- `src/components/EventLog.jsx`: Latest telemetry events.
+The project is built with React, Vite, React Three Fiber, Drei, GSAP, and Zustand. The 3D digital twin is generated from JSON data stored in `src/data/asset.json`, where each component contains its ID, name, type, status, temperature, health, battery value, position, scale, and color.
+The main app layout is handled in src/App.jsx. The 3D scene is created in `src/components/Scene.jsx`, which manages lighting, camera controls, environment, grid floor, and smooth camera focus behavior. The EV bike model and its product structure are built in `src/components/DigitalTwin.jsx`, while each interactive component is rendered through `src/components/TwinPart.jsx`.
+Application state is managed with Zustand in `src/store/useTwinStore.js`. This store controls selected components, telemetry updates, component visibility, dashboard values, event logs, theme mode, inspection mode, exploded view, and camera reset actions.
+Live telemetry is simulated in `src/hooks/useLiveTelemetry.js`, which updates component health, temperature, battery, and status every 2.5 seconds. The dashboard UI is split into separate components for KPIs, selected component details, visibility controls, and event logs.
 
 ## Performance Notes
 
