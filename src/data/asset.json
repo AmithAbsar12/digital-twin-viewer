@@ -1,0 +1,115 @@
+{
+  "assetId": "EV-001",
+  "assetName": "Smart EV Bike",
+  "assetType": "vehicle",
+  "components": [
+    {
+      "id": "FRM-001",
+      "name": "Aluminum Frame",
+      "type": "frame",
+      "status": "normal",
+      "temperature": 31,
+      "health": 96,
+      "battery": 100,
+      "position": [0, 0.9, 0],
+      "scale": [2.9, 0.18, 0.32],
+      "color": "#7dd3fc"
+    },
+    {
+      "id": "BAT-001",
+      "name": "Battery Pack",
+      "type": "battery",
+      "status": "normal",
+      "temperature": 34,
+      "health": 92,
+      "battery": 84,
+      "position": [-0.45, 0.55, 0],
+      "scale": [1.15, 0.42, 0.5],
+      "color": "#38bdf8"
+    },
+    {
+      "id": "MTR-001",
+      "name": "Rear Hub Motor",
+      "type": "motor",
+      "status": "warning",
+      "temperature": 68,
+      "health": 78,
+      "battery": 100,
+      "position": [1.65, 0.32, 0],
+      "scale": [0.46, 0.46, 0.46],
+      "color": "#a3e635"
+    },
+    {
+      "id": "CTL-001",
+      "name": "Motor Controller",
+      "type": "controller",
+      "status": "normal",
+      "temperature": 42,
+      "health": 88,
+      "battery": 100,
+      "position": [0.35, 0.5, 0],
+      "scale": [0.56, 0.28, 0.42],
+      "color": "#f8fafc"
+    },
+    {
+      "id": "SNS-001",
+      "name": "Front Proximity Sensor",
+      "type": "sensor",
+      "status": "normal",
+      "temperature": 28,
+      "health": 94,
+      "battery": 73,
+      "position": [-1.95, 0.9, 0],
+      "scale": [0.2, 0.2, 0.2],
+      "color": "#22c55e"
+    },
+    {
+      "id": "SNS-002",
+      "name": "Rear Brake Sensor",
+      "type": "sensor",
+      "status": "critical",
+      "temperature": 74,
+      "health": 52,
+      "battery": 61,
+      "position": [1.85, 0.92, 0],
+      "scale": [0.2, 0.2, 0.2],
+      "color": "#22c55e"
+    },
+    {
+      "id": "SNS-003",
+      "name": "Battery Thermal Sensor",
+      "type": "sensor",
+      "status": "warning",
+      "temperature": 63,
+      "health": 80,
+      "battery": 68,
+      "position": [-0.45, 1.05, 0.36],
+      "scale": [0.18, 0.18, 0.18],
+      "color": "#22c55e"
+    },
+    {
+      "id": "SNS-004",
+      "name": "Wheel Speed Sensor",
+      "type": "sensor",
+      "status": "normal",
+      "temperature": 32,
+      "health": 91,
+      "battery": 88,
+      "position": [-1.65, 0.3, 0.34],
+      "scale": [0.18, 0.18, 0.18],
+      "color": "#22c55e"
+    },
+    {
+      "id": "SNS-005",
+      "name": "GPS Telemetry Module",
+      "type": "sensor",
+      "status": "offline",
+      "temperature": 22,
+      "health": 66,
+      "battery": 49,
+      "position": [0.2, 1.18, 0],
+      "scale": [0.2, 0.2, 0.2],
+      "color": "#22c55e"
+    }
+  ]
+}
